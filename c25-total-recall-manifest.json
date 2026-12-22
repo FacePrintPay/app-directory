@@ -1,0 +1,28 @@
+{
+  "repo": "FacePrintPay/app-directory",
+  "stack": [
+    ".tsx(118)",
+    ".mdx(14)",
+    ".png(12)",
+    ".json(8)",
+    ".md(6)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/app-directory` \u2022 License: `Apache-2.0",
+  "file_count": 193,
+  "vercel_url": "https://app-directory-phi-azure.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/app-directory/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/app-directory/license.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/app-directory/readme.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/app-directory/app/_internal/readme.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/app-directory/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/app-directory/license.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/app-directory/readme.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/app-directory/app/_internal/readme.md",
+    "recovered://ALL-FILES/termux_home/github_sync/app-directory/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/app-directory/license.md",
+    "recovered://ALL-FILES/termux_home/github_sync/app-directory/readme.md",
+    "recovered://ALL-FILES/termux_home/github_sync/app-directory/app/_internal/readme.md"
+  ],
+  "synced_at": "2026-12-21T21:04:58.189516"
+}
